@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Mode Guard",
+  "version": "1.0.0",
+  "description": "Blocks Instagram, YouTube, Reddit and LinkedIn in this browser while Focus Mode is on in OpenChamber.",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw1TajYtQoK65lMv6bS2h72uuccMzCPPSHqkNBIKaACfmd1ix7JWeA8GK/UmAlsAizIBjxLYab1U4ALWcnNHq5dAfMovWat55uzHpxsOCjcz++3wpE4v/aNvwk9zEURjzzycS6rG6i4DfEgzAJdzo51/f2PplJszAFiW9gx2lLNr3ywax9r5EUZchllBjfppuUE8OOUMJVz7bzGHN/AwZQzTFAh5sLJuspJVavgkqQmYRsMfk7JzoZSJK4VsVm9AhxCG3q3AZMXbI6A/k4qSt7GT92oS1SfKVGinRf1a1E/plBuVxqGQf3Q6YJiyXQqQzz8+c6gRkOrfKETP7kf8gMQIDAQAB",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "alarms",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "*://*.instagram.com/*",
+    "*://*.instagr.am/*",
+    "*://*.youtube.com/*",
+    "*://*.youtu.be/*",
+    "*://*.youtube-nocookie.com/*",
+    "*://*.reddit.com/*",
+    "*://*.redd.it/*",
+    "*://*.linkedin.com/*",
+    "*://*.lnkd.in/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Focus Mode Guard",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "incognito": "spanning"
+}

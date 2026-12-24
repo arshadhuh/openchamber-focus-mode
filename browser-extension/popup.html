@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Mode Guard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main id="app" data-mode="loading">
+    <header class="top">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h11M6.5 21h11M8 3c0 4.3 8 4.7 8 9s-8 4.7-8 9M16 3c0 4.3-8 4.7-8 9s8 4.7 8 9"/></svg>
+        </span>
+        <span>Focus Mode Guard</span>
+      </div>
+      <span class="pill" id="pill">…</span>
+    </header>
+
+    <section class="view view-active" aria-live="polite">
+      <div class="eyebrow">Focus lock active</div>
+      <div class="count" id="count">08:00:00</div>
+      <div class="sub" id="sub">remaining of 8 hours</div>
+      <div class="bar" role="progressbar" aria-label="Focus lock progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+      <div class="meta">
+        <span id="ends"></span>
+        <span id="browser"></span>
+      </div>
+      <div class="sites" id="sites"></div>
+      <p class="quiet">Managed in OpenChamber. There is no off switch here.</p>
+    </section>
+
+    <section class="view view-off" aria-live="polite">
+      <h1>Focus Mode is off</h1>
+      <p class="sub">Start an 8-hour lock from OpenChamber. Once it's on, it stays on until the timer ends.</p>
+      <div class="sites" id="off-sites"></div>
+      <p class="quiet" id="conn-note">Waiting for a lock from OpenChamber.</p>
+    </section>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

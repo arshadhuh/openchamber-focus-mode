@@ -1,0 +1,47 @@
+{
+  "name": "openchamber-focus-mode",
+  "version": "1.0.0",
+  "description": "Lock Instagram, YouTube, Reddit and LinkedIn in Chrome and Edge for 8 hours. Once started, there is no off switch.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run typecheck && bun test && bun run build"
+  },
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": {
+      "openchamber": ">=2.11.0"
+    },
+    "id": "focus-mode",
+    "name": "Focus Mode",
+    "icon": "icon.svg",
+    "contributes": {
+      "statusSection": {
+        "entry": "status/index.html",
+        "title": "Focus Mode",
+        "height": 96
+      },
+      "service": {
+        "entry": "service/main.js",
+        "runtime": "host",
+        "permissions": {
+          "exec": [
+            "focus-guard-host.exe",
+            "schtasks.exe"
+          ]
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "@openchamber/sdk": "2.11.0"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0",
+    "typescript": "7.1.2"
+  }
+}

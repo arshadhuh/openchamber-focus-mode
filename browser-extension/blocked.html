@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Mode — blocked</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main class="shell" id="shell" data-mode="loading">
+    <section class="card" aria-live="polite">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h11M6.5 21h11M8 3c0 4.3 8 4.7 8 9s-8 4.7-8 9M16 3c0 4.3-8 4.7-8 9s8 4.7 8 9"/></svg>
+      </div>
+      <div class="eyebrow" id="eyebrow">Focus Mode Guard</div>
+      <h1 id="title">This site is blocked</h1>
+      <p class="lede" id="lede">Instagram, YouTube, Reddit and LinkedIn are blocked in this browser while Focus Mode is on.</p>
+
+      <div class="timer-block" id="timerBlock">
+        <div class="timer" id="timer">08:00:00</div>
+        <div class="timer-label" id="timerLabel">remaining of 8 hours</div>
+        <div class="bar" role="progressbar" aria-label="Focus lock progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+        <div class="meta">
+          <span id="ends"></span>
+          <span id="guard"></span>
+        </div>
+      </div>
+
+      <div class="sites" id="sites"></div>
+      <p class="quiet" id="quiet">No off switch — this page unlocks by itself when the timer reaches zero.</p>
+      <div class="done-actions" id="doneActions">
+        <button type="button" class="btn" id="closeBtn">Close this tab</button>
+        <span class="quiet">Then open the site again.</span>
+      </div>
+    </section>
+    <p class="foot">Only Chrome and Edge are affected. Nothing else on your computer is blocked.</p>
+  </main>
+  <script src="shared.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>
