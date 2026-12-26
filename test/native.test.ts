@@ -89,6 +89,18 @@ function runHelper(mode: string, env: NodeJS.ProcessEnv): Record<string, any> {
 }
 
 describe('Focus Mode helper native protocol', () => {
+  test('defaults to a 4-hour lock', () => {
+    const dataDir = mkdtempSync(path.join(tmpdir(), 'fm-default-'));
+    try {
+      const env: NodeJS.ProcessEnv = { ...process.env, FOCUS_MODE_DATA_DIR: dataDir };
+      delete env.FOCUS_MODE_DURATION_MS;
+      const status = runHelper('status', env);
+      expect(status.state.durationMs).toBe(4 * 60 * 60 * 1000);
+    } finally {
+      rmSync(dataDir, { recursive: true, force: true });
+    }
+  });
+
   test('pushes start and end to both Chrome and Edge guards without polling', async () => {
     const dataDir = mkdtempSync(path.join(tmpdir(), 'fm-native-'));
     const env = {

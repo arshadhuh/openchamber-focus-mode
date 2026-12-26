@@ -1,6 +1,6 @@
 // Focus Mode local helper for OpenChamber.
 // One windowless executable with five jobs:
-//   start     - begin the fixed 8-hour lock (idempotent), wake guards, schedule end
+//   start     - begin the fixed 4-hour lock (idempotent), wake guards, schedule end
 //   finalize  - end the lock if its time has come (idempotent)
 //   register  - register the native-messaging host for Chrome and Edge (HKCU)
 //   native    - stay connected to a browser guard and push state changes
@@ -28,7 +28,7 @@ namespace OpenChamber.FocusMode
         internal const string NativeHostName = "com.openchamber.focus_mode";
         internal const string ExtensionId = "nmohacpfhmojiodgiaefnhcmpipljgim";
         internal const string HostVersion = "1.0.0";
-        internal const long DefaultDurationMs = 8L * 60L * 60L * 1000L;
+        internal const long DefaultDurationMs = 4L * 60L * 60L * 1000L;
 
         [DllImport("kernel32.dll", SetLastError = true, CharSet = CharSet.Unicode)]
         private static extern bool MoveFileEx(string existingFile, string newFile, int flags);

@@ -78,6 +78,7 @@ describe('Focus Mode Guard extension package', () => {
 
   test('formats remaining time and guards against invalid state', () => {
     const shared = contextFromShared();
+    expect(shared.FM_DURATION_MS).toBe(4 * 60 * 60 * 1000);
     expect(shared.fmFormatRemaining(8 * 3600 * 1000)).toBe('08:00:00');
     expect(shared.fmFormatRemaining(7 * 3600 * 1000 + 42 * 60 * 1000 + 18 * 1000)).toBe('07:42:18');
     expect(shared.fmFormatRemaining(1)).toBe('00:00:01');

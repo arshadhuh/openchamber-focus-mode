@@ -1,6 +1,6 @@
 # Focus Mode
 
-An OpenChamber extension that locks **Instagram, YouTube, Reddit and LinkedIn** in **Chrome and Edge** for 8 straight hours. Once a lock starts there is no switch to turn it off. The Work Status strip shows the remaining time until it ends.
+An OpenChamber extension that locks **Instagram, YouTube, Reddit and LinkedIn** in **Chrome and Edge** for 4 straight hours. Once a lock starts there is no switch to turn it off. The Work Status strip shows the remaining time until it ends.
 
 Nothing else on the computer is touched: no hosts file edits, no firewall rules, no DNS or proxy changes. Other browsers and apps are unaffected.
 
@@ -10,8 +10,8 @@ Nothing else on the computer is touched: no hosts file edits, no firewall rules,
 
 | Locked | Off and ready |
 | --- | --- |
-| ![Focus lock active in the Work Status panel with the remaining time, end time and guarded browsers](docs/screenshots/work-status-locked.png) | ![Focus Mode off in the Work Status panel with the Start 8 hours button](docs/screenshots/work-status-ready.png) |
-| Live countdown, end time and guarded browsers; no stop, pause or reset. | **Start 8 hours** is the only switch. |
+| ![Focus lock active in the Work Status panel with the remaining time, end time and guarded browsers](docs/screenshots/work-status-locked.png) | ![Focus Mode off in the Work Status panel with the Start 4 hours button](docs/screenshots/work-status-ready.png) |
+| Live countdown, end time and guarded browsers; no stop, pause or reset. | **Start 4 hours** is the only switch. |
 
 **Blocked page** — shown instead of a blocked site while a lock is active, then once the timer reaches zero:
 
@@ -47,12 +47,12 @@ Nothing else on the computer is touched: no hosts file edits, no firewall rules,
    - Repeat in **every Chrome and Edge profile** you use.
    - If you use private windows, open the guard's details in each browser and allow it in **Incognito** (Chrome) or **InPrivate** (Edge).
 5. The strip checks both browsers off as soon as their guards connect (usually within a second or two).
-6. Click **Start 8 hours**, then confirm. That is the only switch.
+6. Click **Start 4 hours**, then confirm. That is the only switch.
 
 ## What you will see
 
 - **Work Status → Focus Mode strip**
-  - Off and ready: a short explanation and **Start 8 hours**. Starting asks once to confirm.
+  - Off and ready: a short explanation and **Start 4 hours**. Starting asks once to confirm.
   - Locked: a live `HH:MM:SS` countdown, a progress bar, end time, blocked sites and guarded browsers. No stop, pause, cancel or reset control. Starting again does nothing and never extends or shortens the timer.
   - Setup: a short checklist for the helper, Chrome and Edge.
 - **Browser guard popup** (toolbar icon): read-only countdown when locked, "Focus Mode is off" otherwise. No toggle.

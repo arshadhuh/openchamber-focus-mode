@@ -1,7 +1,7 @@
 {
   "name": "openchamber-focus-mode",
   "version": "1.0.0",
-  "description": "Lock Instagram, YouTube, Reddit and LinkedIn in Chrome and Edge for 8 hours. Once started, there is no off switch.",
+  "description": "Lock Instagram, YouTube, Reddit and LinkedIn in Chrome and Edge for 4 hours. Once started, there is no off switch.",
   "private": true,
   "type": "module",
   "license": "MIT",

@@ -394,13 +394,13 @@ function renderReady(): void {
   const grow = el('div', 'grow');
   grow.append(
     el('div', 'h', 'Focus Mode is off'),
-    el('div', 'sub', 'Start an 8-hour lock. Once it is on, there is no off switch.'),
+    el('div', 'sub', 'Start a 4-hour lock. Once it is on, there is no off switch.'),
   );
 
   const actions = el('div', 'actions');
   if (confirming) {
     addButton(actions, {
-      label: 'Lock for 8 hours',
+      label: 'Lock for 4 hours',
       variant: 'default',
       loading: busyAction === 'start',
       disabled: busyAction !== null,
@@ -419,7 +419,7 @@ function renderReady(): void {
     });
   } else {
     addButton(actions, {
-      label: 'Start 8 hours',
+      label: 'Start 4 hours',
       variant: 'default',
       onClick: () => {
         confirming = true;

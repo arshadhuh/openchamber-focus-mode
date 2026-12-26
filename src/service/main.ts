@@ -55,7 +55,7 @@ type HelperResult = {
 
 const SERVICE_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PACKAGE_DIR = path.resolve(SERVICE_DIR, '..');
-const DEFAULT_DURATION_MS = 8 * 60 * 60 * 1000;
+const DEFAULT_DURATION_MS = 4 * 60 * 60 * 1000;
 const EXTENSION_ID = 'nmohacpfhmojiodgiaefnhcmpipljgim';
 const NATIVE_HOST_NAME = 'com.openchamber.focus_mode';
 

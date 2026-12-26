@@ -6,7 +6,7 @@ const FM_BLOCKED_SITES = [
   { name: 'LinkedIn', domains: ['linkedin.com', 'lnkd.in'] },
 ];
 const FM_BLOCKED_DOMAINS = FM_BLOCKED_SITES.flatMap((site) => site.domains);
-const FM_DURATION_MS = 8 * 60 * 60 * 1000;
+const FM_DURATION_MS = 4 * 60 * 60 * 1000;
 
 function fmNormalizeState(raw) {
   const value = raw && typeof raw === 'object' ? raw : {};

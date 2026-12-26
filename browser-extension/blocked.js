@@ -46,7 +46,7 @@
     document.title = 'Focus Mode — complete';
     eyebrow.textContent = 'Focus Mode complete';
     title.textContent = "You're free to browse";
-    lede.textContent = 'The 8-hour lock has ended and blocking is off in Chrome and Edge.';
+    lede.textContent = 'The 4-hour lock has ended and blocking is off in Chrome and Edge.';
   }
 
   function render() {
